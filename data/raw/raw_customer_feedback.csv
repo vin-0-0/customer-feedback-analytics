@@ -1,0 +1,29 @@
+ticket_id,customer_id,raw_text,timestamp
+TCK-2026000,CUST-5000,"My delivery for order #AK-8942 is delayed by 4 days now. This is ridiculous, cancel it.",2026-10-10 09:00:00
+TCK-2026001,CUST-5001,The package arrived completely broken and leaking out of the box. Extremely poor handling.,2026-10-10 10:00:00
+TCK-2026002,CUST-5002,Absolutely love the new product packaging! Super fast delivery to Bangalore.,2026-10-10 11:00:00
+TCK-2026003,CUST-5003,I noticed a double deduction on my credit card statement for my last billing cycle.,2026-10-10 12:00:00
+TCK-2026004,CUST-5004,Your web portal keeps logging me out and throwing a 502 bad gateway error on checkout.,2026-10-10 13:00:00
+TCK-2026005,CUST-5005,Are these products safe for children under 5 years old? Please provide details.,2026-10-10 14:00:00
+TCK-2026006,CUST-5006,The driver dropped the order at the wrong house. My neighbor had to bring it to me.,2026-10-10 15:00:00
+TCK-2026007,CUST-5007,Is there a bulk discount if our retail storefront buys 500 units of this item?,2026-10-10 16:00:00
+TCK-2026008,CUST-5008,"My order #AK-9021 has not shipped yet, even though I placed it a week ago. Please check the status.",2026-10-11 09:00:00
+TCK-2026009,CUST-5009,"The glass bottle was shattered when I opened the package. I want a replacement immediately.",2026-10-11 09:30:00
+TCK-2026010,CUST-5010,"Great experience! The product quality exceeded my expectations and delivery was earlier than promised.",2026-10-11 10:00:00
+TCK-2026011,CUST-5011,"I was charged twice for order #AK-9055. Please refund the duplicate payment as soon as possible.",2026-10-11 10:30:00
+TCK-2026012,CUST-5012,"I cannot reset my password. The verification email never arrives, even after several attempts.",2026-10-11 11:00:00
+TCK-2026013,CUST-5013,"Could you share the ingredients list and allergen information for this product?",2026-10-11 11:30:00
+TCK-2026014,CUST-5014,"My package was marked as delivered, but nothing was received at my address. Please investigate.",2026-10-11 12:00:00
+TCK-2026015,CUST-5015,"We operate a chain of retail stores and would like a quotation for purchasing 1000 units.",2026-10-11 12:30:00
+TCK-2026016,CUST-5016,"The item I received is the wrong color and model. How can I exchange it?",2026-10-11 13:00:00
+TCK-2026017,CUST-5017,"I am very disappointed with the customer service. Nobody has responded to my complaint for three days.",2026-10-11 13:30:00
+TCK-2026018,CUST-5018,"The checkout page freezes whenever I try to apply a discount coupon. Please fix this issue.",2026-10-11 14:00:00
+TCK-2026019,CUST-5019,"The new product is fantastic, easy to use, and worth every rupee. I will definitely order again.",2026-10-11 14:30:00
+TCK-2026020,CUST-5020,"I returned my order last week, but the refund has still not been credited to my account.",2026-10-11 15:00:00
+TCK-2026021,CUST-5021,"The outer packaging was wet and badly damaged, although the product inside seems to be fine.",2026-10-11 15:30:00
+TCK-2026022,CUST-5022,"Do you offer international shipping, and how much would delivery to Singapore cost?",2026-10-11 16:00:00
+TCK-2026023,CUST-5023,"My subscription renewed automatically even though I thought I had cancelled it last month.",2026-10-12 09:00:00
+TCK-2026024,CUST-5024,"I need to update the shipping address for my order before it leaves the warehouse.",2026-10-12 09:30:00
+TCK-2026025,CUST-5025,"The product stopped working after two days of use. Please let me know how to claim the warranty.",2026-10-12 10:00:00
+TCK-2026026,CUST-5026,"Your mobile application crashes every time I open the order tracking page after the latest update.",2026-10-12 10:30:00
+TCK-2026027,CUST-5027,"We received all 200 units on time, and the packaging and product quality were excellent. Thank you!",2026-10-12 11:00:00
